@@ -1,0 +1,7 @@
+__pycache__/
+.env*
+*.vtt
+!ejemplo.vtt
+*.md
+!README.md
+!ejemplo-acta.md
